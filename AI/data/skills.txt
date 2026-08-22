@@ -1,0 +1,18 @@
+TECHNICAL SKILLS
+
+Programming languages: Python, Java, JavaScript.
+Backend and APIs: Django, Django REST Framework, RESTful APIs, authentication, authorization, server-side validation, and structured error handling.
+Frontend: React.js/ReactJS, HTML, CSS, and Tailwind CSS.
+Databases: MySQL, MongoDB, SQL, and PostgreSQL.
+Tools and libraries: Git, GitHub, Postman, and Axios.
+Computer science: Data Structures, Object-Oriented Programming, DBMS, Operating Systems, and Computer Networks.
+Soft skills: Collaboration, Communication, Planning, Teamwork, Time Management, and Leadership.
+
+CERTIFICATIONS
+- IBM Web Development certification, issued in 2023.
+- IBM Python certification, issued in 2023.
+- IBM Python and Big Data certification, issued in 2023.
+- IBM Cloud Computing certification, issued in 2023.
+- Ethical Hacking certification, issued by IBM in 2024.
+- Django REST Framework certification, in progress through Coursera.
+- SQL for Data Management certification, through Coursera.

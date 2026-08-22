@@ -1,0 +1,39 @@
+SANSKAR OMER
+
+PROFESSIONAL SUMMARY
+Full Stack Developer and Computer Science student with hands-on experience building Python-based backend systems and modern web applications. Experienced with RESTful API development, database-driven architectures, frontend integration, and end-to-end application workflows. Interested in software and web development, learning new technologies, collaborating with teams, and solving real-world problems.
+
+CONTACT
+Phone: +91 7310069062
+Email: Sanskaromer7@gmail.com
+Location: Lucknow, Uttar Pradesh, India
+LinkedIn: https://www.linkedin.com/in/sanskaromer
+GitHub: https://github.com/SanskarOmer
+LeetCode: https://leetcode.com/u/sanskaromer7
+
+EDUCATION
+Bachelor of Technology in Computer Science
+College: SRMCEM, Lucknow
+University: Dr. A.P.J. Abdul Kalam Technical University
+Duration: 2022-2026
+Academic result: 8.2 CGPA
+
+Earlier education: Intermediate, Saraswati Vidya Mandir, Bindki, Fatehpur, 2020-2021, 86%.
+
+PROFESSIONAL EXPERIENCE
+Toeho AI Technology Pvt. Ltd.
+Role: Full Stack Developer Intern
+Duration: January 2026 - Present
+Responsibilities and experience:
+- Integrated RESTful APIs with frontend components for smooth data communication.
+- Handled API requests and responses, data rendering, and error handling.
+- Collaborated with teams to meet project goals.
+
+ACHIEVEMENTS AND ACTIVITIES
+- College-nominated participant for Smart India Hackathon (SIH).
+- Runner-up in a first-year UI competition hosted by the AlgoZenith club at SRMCEM.
+- Finalist in a second-year UI/UX competition hosted by the CSI club at SRMCEM.
+- Assistant Coordinator for the AlgoZenith Technical Club at SRMCEM.
+
+FREELANCE
+Created custom vector art and UI designs while collaborating with clients to understand their needs and deliver successful outcomes.

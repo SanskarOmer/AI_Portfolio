@@ -1,0 +1,33 @@
+PROJECTS
+
+1. Progressa - Smart Academic Project Tracking and Repository System
+Description: A full-stack academic project management platform for project submission, tracking, repository management, and faculty review.
+Technologies reported across the resume materials: Django, Django REST Framework, PostgreSQL, HTML, and CSS.
+Contributions:
+- Developed RESTful APIs to support core application workflows.
+- Built structured workflows for academic project submission, tracking, and faculty review.
+- Implemented centralized project repository functionality with status updates.
+- Added role-based access for students, faculty, and administrators.
+- Designed a scalable backend with secure data handling.
+- Modeled and managed relational data for consistency and scalability.
+- Added authentication, authorization, server-side input validation, and structured error handling.
+
+2. AI Image Enhancer
+GitHub: https://github.com/SanskarOmer/ai-image-enhancer
+Description: A web application for automatically enhancing image quality through a third-party AI image enhancement API.
+Technologies reported across the resume materials: React.js/ReactJS, Axios, Tailwind CSS, and PicWish API.
+Contributions:
+- Integrated the PicWish API for AI-based image enhancement.
+- Implemented secure image upload, image preview, and image processing workflows.
+- Added loading indicators and real-time enhancement feedback.
+- Handled API communication, request-response cycles, timeouts, state management, and errors.
+- Designed a modern, responsive user interface.
+
+3. Task Assigner Using React
+GitHub: https://github.com/SanskarOmer/task-assigner-react
+Description: A task management web application for creating, assigning, and tracking tasks.
+Technologies: React.
+Contributions:
+- Implemented user authentication and role-based access control.
+- Added dynamic task updates and real-time UI feedback.
+- Designed reusable components and managed application state for scalability.

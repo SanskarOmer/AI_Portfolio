@@ -1,0 +1,19 @@
+HR QUESTIONS
+
+Use these questions to evaluate Sanskar Omer's background. Answers must be based only on the portfolio files.
+
+1. Tell me about yourself.
+2. What are your strongest technical skills?
+3. Which project are you most proud of?
+4. Explain the Progressa project.
+5. Explain the AI Image Enhancer project.
+6. What did you do during your internship at Toeho AI Technology?
+7. How do you handle API errors?
+8. What is your experience with authentication and authorization?
+9. Have you worked with databases?
+10. What are your achievements outside academics?
+11. Why should we consider you for a full-stack development role?
+12. What are your career goals?
+13. Are you available for full-time work?
+14. What salary do you expect?
+15. Are you willing to relocate?

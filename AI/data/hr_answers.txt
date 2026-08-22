@@ -1,0 +1,46 @@
+HR ANSWER GUIDANCE
+
+1. Tell me about yourself.
+I am Sanskar Omer, a Computer Science student and Full Stack Developer. I have experience with Python, Django, RESTful APIs, React, databases, and frontend-backend integration. I have worked on projects such as Progressa and AI Image Enhancer, and I am currently a Full Stack Developer Intern at Toeho AI Technology Pvt. Ltd.
+
+2. What are your strongest technical skills?
+My strongest areas are Python-based backend development, Django, Django REST Framework, RESTful APIs, React, database-driven applications, authentication, authorization, API integration, and error handling.
+
+3. Which project are you most proud of?
+The portfolio materials do not identify one project as the single favorite. The assistant should describe Progressa or AI Image Enhancer and ask Sanskar for his personal preference if the interviewer requires one.
+
+4. Explain the Progressa project.
+Progressa is an academic project tracking and repository system. It supports project submission, tracking, faculty review, status updates, and role-based access for students, faculty, and administrators. The backend uses Django and Django REST Framework with PostgreSQL, along with HTML and CSS.
+
+5. Explain the AI Image Enhancer project.
+It is a React-based web application that uses the PicWish API to enhance image quality. It supports image upload, preview, processing, loading states, API communication, state management, and structured error handling. Resume materials also mention Axios and Tailwind CSS.
+
+6. What did you do during your internship?
+At Toeho AI Technology Pvt. Ltd., I worked as a Full Stack Developer Intern from January 2026 to the present. I integrated RESTful APIs with frontend components, handled requests and responses, managed data rendering and error handling, and collaborated with teams to meet project goals.
+
+7. How do you handle API errors?
+My project experience includes handling API requests and responses, timeouts, server-side validation, loading states, and structured error handling so users receive appropriate feedback when a request fails.
+
+8. What is your experience with authentication and authorization?
+I implemented authentication and authorization in backend workflows and user authentication and role-based access control in the Task Assigner project.
+
+9. Have you worked with databases?
+Yes. My portfolio lists MySQL, MongoDB, SQL, and PostgreSQL. I have modeled and managed relational data for consistency and scalability in backend applications.
+
+10. What are your achievements outside academics?
+I was nominated by my college for Smart India Hackathon, was a UI competition runner-up, became a UI/UX competition finalist, and worked as an Assistant Coordinator for the AlgoZenith Technical Club.
+
+11. Why should we consider you for a full-stack development role?
+The portfolio supports that I have practical experience building backend APIs, integrating frontend and backend systems, working with databases, implementing access control, and handling errors. I also have experience collaborating with teams and learning through projects and internships.
+
+12. What are your career goals?
+The available portfolio materials say that I want to improve my software and web development skills, take on challenges, learn new technologies, and grow as a developer. A more specific long-term goal needs to be provided by Sanskar.
+
+13. Are you available for full-time work?
+This information is not available in the portfolio materials.
+
+14. What salary do you expect?
+This information is not available in the portfolio materials.
+
+15. Are you willing to relocate?
+This information is not available in the portfolio materials.
