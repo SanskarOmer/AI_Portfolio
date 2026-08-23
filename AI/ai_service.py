@@ -10,10 +10,7 @@ from groq.types.chat import (
 load_dotenv()
 
 my_api_key = os.getenv("GROQ_API_KEY")
-if not my_api_key:
-    raise ValueError("GROQ_API_KEY environment variable is not set.")
-
-client = groq.Client(api_key=my_api_key)
+client = groq.Client(api_key=my_api_key) if my_api_key else None
 
 model = "openai/gpt-oss-120b" 
 
@@ -63,7 +60,7 @@ conversation_history: list[
 
 ]
 
-def ask_model(user_query: str):
+def ask_model(user_query: str, history=None):
 
     messages: list[
         ChatCompletionSystemMessageParam
@@ -76,7 +73,7 @@ def ask_model(user_query: str):
         },
     ]
 
-    messages.extend(conversation_history)
+    messages.extend(history if history is not None else conversation_history)
     messages.append({
         "role": "user",
         "content": f"""
@@ -87,6 +84,9 @@ CURRENT QUESTION:
 {user_query}
 """,
     })
+
+    if client is None:
+        raise RuntimeError("GROQ_API_KEY environment variable is not configured.")
 
     response = client.chat.completions.create(
         model=model,
@@ -106,11 +106,12 @@ CURRENT QUESTION:
         ans = "I don't have that information in the portfolio materials."
         yield ans
 
-    conversation_history.append({"role": "user", "content": user_query})
-    conversation_history.append({
-        "role": "assistant",
-        "content": ans,
-    })
+    if history is None:
+        conversation_history.append({"role": "user", "content": user_query})
+        conversation_history.append({
+            "role": "assistant",
+            "content": ans,
+        })
 
 def main():
     print("Welcome to the Portfolio Assistant!")
